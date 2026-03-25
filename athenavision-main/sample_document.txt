@@ -1,0 +1,2 @@
+This is a sampel document to test the AI corections. Their is severall spelling mistakes init.
+I hope the AI can fixes them and provide a accuracte output with confidance scores!
